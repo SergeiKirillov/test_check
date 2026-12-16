@@ -12,17 +12,29 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'ТестCheck';
 
   @override
-  String get version => 'Версия';
+  String get homeTitle => 'Start Page';
 
   @override
-  String get build => 'Сборка';
+  String get welcomeMessage => 'Welcome to ТестCheck';
 
   @override
-  String get buildDate => 'Дата сборки';
+  String get menu => 'Menu';
 
   @override
-  String get buildTime => 'Время сборки';
+  String get about => 'About';
 
   @override
-  String get aboutScreenTitle => 'О программе';
+  String get version => 'Version';
+
+  @override
+  String get build => 'Build';
+
+  @override
+  String get buildDate => 'Build Date';
+
+  @override
+  String get buildTime => 'Build Time';
+
+  @override
+  String get aboutScreenTitle => 'About';
 }

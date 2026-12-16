@@ -101,34 +101,58 @@ abstract class AppLocalizations {
   /// **'ТестCheck'**
   String get appTitle;
 
+  /// No description provided for @homeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Start Page'**
+  String get homeTitle;
+
+  /// No description provided for @welcomeMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to ТестCheck'**
+  String get welcomeMessage;
+
+  /// No description provided for @menu.
+  ///
+  /// In en, this message translates to:
+  /// **'Menu'**
+  String get menu;
+
+  /// No description provided for @about.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get about;
+
   /// No description provided for @version.
   ///
   /// In en, this message translates to:
-  /// **'Версия'**
+  /// **'Version'**
   String get version;
 
   /// No description provided for @build.
   ///
   /// In en, this message translates to:
-  /// **'Сборка'**
+  /// **'Build'**
   String get build;
 
   /// No description provided for @buildDate.
   ///
   /// In en, this message translates to:
-  /// **'Дата сборки'**
+  /// **'Build Date'**
   String get buildDate;
 
   /// No description provided for @buildTime.
   ///
   /// In en, this message translates to:
-  /// **'Время сборки'**
+  /// **'Build Time'**
   String get buildTime;
 
   /// No description provided for @aboutScreenTitle.
   ///
   /// In en, this message translates to:
-  /// **'О программе'**
+  /// **'About'**
   String get aboutScreenTitle;
 }
 

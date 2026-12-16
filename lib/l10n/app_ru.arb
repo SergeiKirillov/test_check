@@ -1,6 +1,10 @@
 {
   "@@locale": "ru",
   "appTitle": "ТестCheck",
+  "HomeTitle": "Главная",
+  "welcomeMessage": "Добро пожаловать в ТестCheck",
+  "menu": "Меню",
+  "about":"О программе",
   "version": "Версия",
   "build": "Сборка",
   "buildDate": "Дата сборки",

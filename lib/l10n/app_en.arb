@@ -1,9 +1,13 @@
 {
   "@@locale": "en",
   "appTitle": "ТестCheck",
-  "version": "Версия",
-  "build": "Сборка",
-  "buildDate": "Дата сборки",
-  "buildTime": "Время сборки",
-  "aboutScreenTitle": "О программе"
+  "homeTitle": "Start Page",
+  "welcomeMessage": "Welcome to ТестCheck",
+  "menu": "Menu",
+  "about":"About",
+  "version": "Version",
+  "build": "Build",
+  "buildDate": "Build Date",
+  "buildTime": "Build Time",
+  "aboutScreenTitle": "About"
 }

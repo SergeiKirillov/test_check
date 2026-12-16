@@ -6,7 +6,7 @@ void main() {
   final data = {
     'buildDate':
         '${now.year}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}',
-    'buidTime':
+    'buildTime':
         '${now.hour.toString().padLeft(2, '0')}:${now.minute.toString().padLeft(2, '0')}:${now.second.toString().padLeft(2, '0')}',
   };
 
@@ -15,5 +15,6 @@ void main() {
   file.writeAsStringSync(json.encode(data));
   final rezult =
       'Build info generated: ${data['buildDate']} ${data['buildTime']}';
+  //final rezult = 'Build info generated: ${data['buildTime']}';
   print(rezult);
 }

@@ -12,6 +12,18 @@ class AppLocalizationsRu extends AppLocalizations {
   String get appTitle => 'ТестCheck';
 
   @override
+  String get homeTitle => 'Start Page';
+
+  @override
+  String get welcomeMessage => 'Добро пожаловать в ТестCheck';
+
+  @override
+  String get menu => 'Меню';
+
+  @override
+  String get about => 'О программе';
+
+  @override
   String get version => 'Версия';
 
   @override
