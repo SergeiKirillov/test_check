@@ -4,14 +4,17 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### v 1.0.1 1 
+- Добавлена функция формирования информации о версии 
+    - `dart run tool/generate_build_info.dart` - формируем файл c датой и временем (assets/build_info.json)
+    - `pubspec.yaml` - указана версия и сборка - стр 19 -> `version: 1.0.1+2`
+    
+    `flutter run -d linux` - Запуск на Linux
+    `flutter run -d linux --release` - Запуск на Linux в release
+    `flutter run' - Запуск на Андроид
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### v 1.0.1 2
+- Добавление журнала лога 
+- Добавление окна для просмотра логов
+- Сортировка журнала логов по дате, уровню и категории уведомлений
