@@ -1,0 +1,9 @@
+{
+  "@@locale": "ru",
+  "appTitle": "ТестCheck",
+  "version": "Версия",
+  "build": "Сборка",
+  "buildDate": "Дата сборки",
+  "buildTime": "Время сборки",
+  "aboutScreenTitle": "О программе"
+}
