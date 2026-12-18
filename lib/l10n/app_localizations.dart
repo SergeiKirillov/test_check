@@ -154,6 +154,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'About'**
   String get aboutScreenTitle;
+
+  /// Menu item to open event log screen
+  ///
+  /// In en, this message translates to:
+  /// **'Event log'**
+  String get log;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -9,5 +9,7 @@
   "build": "Build",
   "buildDate": "Build Date",
   "buildTime": "Build Time",
-  "aboutScreenTitle": "About"
+  "aboutScreenTitle": "About",
+  "log": "Event log",
+  "@log": {"description": "Menu item to open event log screen"}
 }

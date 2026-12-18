@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+//import 'package:flutter/foundation.dart';
 
 enum LogLevel { info, warning, error }
 
@@ -20,7 +20,7 @@ class LogEntry {
   });
 
   ///Преобразование в Map для SQLite
-  Map <String, dynamic> toMap() {
+  Map<String, dynamic> toMap() {
     return {
       'id': id,
       'date': date.toIso8601String(),

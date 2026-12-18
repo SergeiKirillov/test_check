@@ -37,4 +37,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutScreenTitle => 'About';
+
+  @override
+  String get log => 'Event log';
 }

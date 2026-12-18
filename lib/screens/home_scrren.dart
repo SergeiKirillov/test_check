@@ -26,11 +26,13 @@ class HomeScreen extends StatelessWidget {
                   Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => const AboutScreen()),
                   );
+                  break;
                 case _MenuAction.log:
                   Navigator.push(
                     context,
                     MaterialPageRoute(builder: (_) => const LogViewerScreen()),
                   );
+                  break;
               }
             },
             itemBuilder: (context) => [
@@ -41,6 +43,17 @@ class HomeScreen extends StatelessWidget {
                     const Icon(Icons.info_outline, size: 20),
                     const SizedBox(width: 12),
                     Text(l10n.about),
+                  ],
+                ),
+              ),
+              const PopupMenuDivider(),                        // визуальный разделитель
+              PopupMenuItem<_MenuAction>(
+                value: _MenuAction.log,
+                child: Row(
+                children: [
+                  const Icon(Icons.list_alt, size: 20),
+                  const SizedBox(width: 12),
+                  Text(l10n.log),                             // добавьте ключ локализации
                   ],
                 ),
               ),

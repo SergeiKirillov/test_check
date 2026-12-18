@@ -9,5 +9,8 @@
   "build": "Сборка",
   "buildDate": "Дата сборки",
   "buildTime": "Время сборки",
-  "aboutScreenTitle": "О программе"
+  "aboutScreenTitle": "О программе",
+  "log":"Журнал событий",
+  "@log":{"description": "Пункт меню для открытия экрана журнала"}
+
 }
