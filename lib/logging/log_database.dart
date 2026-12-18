@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+//import 'package:flutter/material.dart';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
 
@@ -49,7 +49,7 @@ class LogDatabase {
   }
 
   //------------------------------------------------------------------------------
-  //1.Добавление записи
+  //1.Добавление записи (Использует INSERT с ConflictAlgorithm.replace)
   //------------------------------------------------------------------------------
   Future<int> addLog(LogEntry entry) async {
     final db = await database;
@@ -62,8 +62,9 @@ class LogDatabase {
 
   //-------------------------------------------------------------------------------
   // 2. Загрузка записей (с сортировкой по дате: новые -> старые)
-  // 3. Фильтрация по уровню
-  // 4. Фильтрация по категории
+  // -. НОВЫЕ ЗАПИСИ СВЕРХУ
+  // 3. Фильтрация по уровню -- getLogs(level: LogLevel.error) - Добавляет условие level = ?.
+  // 4. Фильтрация по категории -- getLogs(category: 'network')	Добавляет условие category = ?.
   //-------------------------------------------------------------------------------
 
   Future<List<LogEntry>> getLogs({LogLevel? level, String? category}) async {
@@ -96,6 +97,7 @@ class LogDatabase {
 
   //-----------------------------------------------------------------------------------
   // 5. Удаление старых записей
+  // deleteOldLogs(olderThan: Duration(days: 30)) 	Удаляет записи с date < cutoff.
   //-----------------------------------------------------------------------------------
   /// Удаляет записи старые [olderThan] (например, Duration(days:30)).
   Future<int> deleteOldLogs({Duration? olderThan}) async {
@@ -110,6 +112,7 @@ class LogDatabase {
   }
 
   ///Алтернатива: удалить все записи, кроме последних [keepCount].
+  ///keepLatestLogs(100)	Оставляет только последние N записей.
   Future<int> keepLatestLogs(int keepCount) async {
     final db = await database;
     //Получаем id записей, которые нужно оставить

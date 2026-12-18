@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:test_check/logging/log_viewer_screen.dart';
 
 import '../l10n/app_localizations.dart';
 import 'about_screen.dart';
 
-enum _MenuAction { about }
+enum _MenuAction { about, log }
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -24,6 +25,11 @@ class HomeScreen extends StatelessWidget {
                 case _MenuAction.about:
                   Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => const AboutScreen()),
+                  );
+                case _MenuAction.log:
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const LogViewerScreen()),
                   );
               }
             },
