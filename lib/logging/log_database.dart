@@ -81,9 +81,7 @@ class LogDatabase {
       whereParts.add('category = ?');
       whereArgs.add(category);
     }
-    final where = whereParts.isNotEmpty
-        ? 'WHERE ${whereParts.join(' AND ')}'
-        : null;
+    final where = whereParts.isNotEmpty ? whereParts.join(' AND ') : null;
 
     final maps = await db.query(
       _tableName,
